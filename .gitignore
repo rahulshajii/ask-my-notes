@@ -1,0 +1,12 @@
+node_modules/
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+.vite/
+chroma_db/
