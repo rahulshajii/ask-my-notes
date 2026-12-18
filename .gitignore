@@ -10,3 +10,5 @@ __pycache__/
 dist/
 .vite/
 chroma_db/
+tasks.txt
+study_plan.md
